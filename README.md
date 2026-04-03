@@ -253,7 +253,3 @@ Common status codes used: `200`, `201`, `400`, `401`, `403`, `404`, `500`
 ```
 
 ---
-
-## License
-
-MIT
